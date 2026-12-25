@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Feedback.Core/Feedback.Core.csproj" />
+  <Project Path="Feedback.Maui/Feedback.Maui.csproj" />
+  <Project Path="Feedback.WinForms/Feedback.WinForms.csproj" />
+  <Project Path="Checks/Checks.csproj" />
+</Solution>
